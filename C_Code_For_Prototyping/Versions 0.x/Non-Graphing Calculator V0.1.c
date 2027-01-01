@@ -1,4 +1,3 @@
-
 /*
   This is basic C code for a non-graphing calculator.
   V.0.1. --> Basic framwork and addition.
@@ -9,17 +8,20 @@
 int firstNumber;
 int secondNumber;
 
-int addition() {
+int addition() 
+{
     printf("\nThis operation is to add two numbers");
 
     printf("\nFirst Number:- ");
-    if (scanf("%d", &firstNumber) != 1) {
+    if (scanf("%d", &firstNumber) != 1) 
+    {
         printf("\nInvalid input.");
         return 0;
     }
 
     printf("\nSecond Number:- ");
-    if (scanf("%d", &secondNumber) != 1) {
+    if (scanf("%d", &secondNumber) != 1) 
+    {
         printf("\nInvalid input.");
         return 0;
     }
@@ -28,8 +30,9 @@ int addition() {
     return sum;
 }
 
-int main(void) {
-    printf("\nCalculator (Non-Graphing), v1.0\n");
+int main(void) 
+{
+    printf("\nCalculator (Non-Graphing), v0.1\n");
 
     char characterInserted;
 
@@ -39,7 +42,8 @@ int main(void) {
 
     scanf(" %c", &characterInserted);
 
-    switch (characterInserted) {
+    switch (characterInserted) 
+    {
         case 'a':
             printf("\nAddition Selected.");
             printf("\nSum:- %d\n", addition());
