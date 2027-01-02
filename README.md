@@ -31,8 +31,8 @@ The project will be developed incrementally.
 
 - [x] Initial calculator structure
 - [x] Addition
-- [ ] Subtraction
-- [ ] Multiplication
+- [x] Subtraction
+- [x] Multiplication
 - [ ] Division
 - [ ] Improved input validation
 - [ ] Advanced mathematical operations
